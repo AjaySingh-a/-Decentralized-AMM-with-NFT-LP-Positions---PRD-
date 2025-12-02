@@ -1,0 +1,24 @@
+{
+  "commands": [
+    {
+      "MoveCall": {
+        "package": "0xefb7c07fd7b372c3ffebbf51b06d6a2235c59347952a302fb95211a8ed84ed42",
+        "module": "token_a",
+        "function": "mint",
+        "type_arguments": [],
+        "arguments": [
+          {
+            "Object": "0xec392b06a0f7816809e7e34b1e9b103187abdc1c69be1f427c78957d5fe73926"
+          },
+          {
+            "Pure": "100000000000"
+          },
+          {
+            "Pure": "0x409a28e5bd922dfab0a554e0a2c74a1da9c25e6057b64872b7bd01000b001cc2"
+          }
+        ]
+      }
+    }
+  ]
+}
+
